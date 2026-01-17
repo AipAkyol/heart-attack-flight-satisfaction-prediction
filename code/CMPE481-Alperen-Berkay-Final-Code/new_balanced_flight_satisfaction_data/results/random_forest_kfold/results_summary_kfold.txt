@@ -1,0 +1,119 @@
+============================================================
+RANDOM FOREST WITH K-FOLD CROSS VALIDATION
+SATISFACTION PREDICTION
+============================================================
+Number of Folds: 5
+
+------------------------------------------------------------
+MODEL PARAMETERS:
+------------------------------------------------------------
+n_estimators: 300
+max_depth: 20
+min_samples_split: 10
+min_samples_leaf: 4
+max_features: sqrt
+random_state: 28
+n_jobs: -1
+verbose: 0
+class_weight: balanced
+
+------------------------------------------------------------
+TRAINING SET SUMMARY (across all folds):
+------------------------------------------------------------
+ACCURACY       : 0.9694 ± 0.0003 (min: 0.9688, max: 0.9697)
+PRECISION      : 0.9721 ± 0.0007 (min: 0.9711, max: 0.9732)
+RECALL         : 0.9568 ± 0.0004 (min: 0.9565, max: 0.9576)
+F1             : 0.9644 ± 0.0003 (min: 0.9638, max: 0.9648)
+ROC_AUC        : 0.9976 ± 0.0000 (min: 0.9975, max: 0.9976)
+
+------------------------------------------------------------
+VALIDATION SET SUMMARY (across all folds):
+------------------------------------------------------------
+ACCURACY       : 0.9573 ± 0.0014 (min: 0.9547, max: 0.9590)
+PRECISION      : 0.9585 ± 0.0035 (min: 0.9533, max: 0.9636)
+RECALL         : 0.9422 ± 0.0015 (min: 0.9410, max: 0.9452)
+F1             : 0.9503 ± 0.0016 (min: 0.9474, max: 0.9522)
+ROC_AUC        : 0.9932 ± 0.0004 (min: 0.9928, max: 0.9937)
+
+------------------------------------------------------------
+TEST SET METRICS (Ensemble):
+------------------------------------------------------------
+ACCURACY       : 0.9583
+PRECISION      : 0.9595
+RECALL         : 0.9449
+F1             : 0.9522
+ROC_AUC        : 0.9931
+
+============================================================
+INDIVIDUAL FOLD RESULTS:
+============================================================
+
+Fold 1:
+  Training:
+    ACCURACY       : 0.9694
+    PRECISION      : 0.9725
+    RECALL         : 0.9565
+    F1             : 0.9644
+    ROC_AUC        : 0.9976
+  Validation:
+    ACCURACY       : 0.9574
+    PRECISION      : 0.9597
+    RECALL         : 0.9412
+    F1             : 0.9504
+    ROC_AUC        : 0.9936
+
+Fold 2:
+  Training:
+    ACCURACY       : 0.9697
+    PRECISION      : 0.9732
+    RECALL         : 0.9565
+    F1             : 0.9648
+    ROC_AUC        : 0.9976
+  Validation:
+    ACCURACY       : 0.9577
+    PRECISION      : 0.9596
+    RECALL         : 0.9421
+    F1             : 0.9508
+    ROC_AUC        : 0.9930
+
+Fold 3:
+  Training:
+    ACCURACY       : 0.9695
+    PRECISION      : 0.9722
+    RECALL         : 0.9570
+    F1             : 0.9645
+    ROC_AUC        : 0.9976
+  Validation:
+    ACCURACY       : 0.9590
+    PRECISION      : 0.9636
+    RECALL         : 0.9410
+    F1             : 0.9522
+    ROC_AUC        : 0.9937
+
+Fold 4:
+  Training:
+    ACCURACY       : 0.9695
+    PRECISION      : 0.9717
+    RECALL         : 0.9576
+    F1             : 0.9646
+    ROC_AUC        : 0.9976
+  Validation:
+    ACCURACY       : 0.9575
+    PRECISION      : 0.9563
+    RECALL         : 0.9452
+    F1             : 0.9507
+    ROC_AUC        : 0.9931
+
+Fold 5:
+  Training:
+    ACCURACY       : 0.9688
+    PRECISION      : 0.9711
+    RECALL         : 0.9565
+    F1             : 0.9638
+    ROC_AUC        : 0.9975
+  Validation:
+    ACCURACY       : 0.9547
+    PRECISION      : 0.9533
+    RECALL         : 0.9416
+    F1             : 0.9474
+    ROC_AUC        : 0.9928

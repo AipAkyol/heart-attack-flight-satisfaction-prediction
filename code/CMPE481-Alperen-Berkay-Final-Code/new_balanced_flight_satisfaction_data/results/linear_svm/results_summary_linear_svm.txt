@@ -1,0 +1,46 @@
+============================================================
+LINEAR SVM MODEL - SATISFACTION PREDICTION
+============================================================
+
+Timestamp: 2025-12-20 23:29:37
+
+------------------------------------------------------------
+MODEL PARAMETERS:
+------------------------------------------------------------
+Model Type: Calibrated Linear SVM (LinearSVC + CalibratedClassifierCV)
+C: 1.0
+class_weight: balanced
+dual: True
+fit_intercept: True
+intercept_scaling: 1
+loss: hinge
+max_iter: 2000
+multi_class: ovr
+penalty: l2
+random_state: 28
+tol: 0.0001
+verbose: 1
+
+------------------------------------------------------------
+TRAINING SET METRICS:
+------------------------------------------------------------
+ACCURACY       : 0.9362
+PRECISION      : 0.9330
+RECALL         : 0.9187
+F1             : 0.9258
+ROC_AUC        : 0.9790
+
+------------------------------------------------------------
+TEST SET METRICS:
+------------------------------------------------------------
+ACCURACY       : 0.9362
+PRECISION      : 0.9325
+RECALL         : 0.9214
+F1             : 0.9269
+ROC_AUC        : 0.9788
+
+------------------------------------------------------------
+CONFUSION MATRIX (Test Set):
+------------------------------------------------------------
+True Negatives:   13770  |  False Positives:    758
+False Negatives:    893  |  True Positives:   10472

@@ -1,0 +1,44 @@
+============================================================
+LINEAR SVM MODEL - HEART ATTACK PREDICTION
+============================================================
+
+------------------------------------------------------------
+MODEL PARAMETERS:
+------------------------------------------------------------
+Model Type: Calibrated Linear SVM (LinearSVC + CalibratedClassifierCV)
+C: 1.0
+class_weight: balanced
+dual: True
+fit_intercept: True
+intercept_scaling: 1
+loss: hinge
+max_iter: 2000
+multi_class: ovr
+penalty: l2
+random_state: 28
+tol: 0.0001
+verbose: 1
+
+------------------------------------------------------------
+TRAINING SET METRICS:
+------------------------------------------------------------
+ACCURACY       : 0.8069
+PRECISION      : 0.8089
+RECALL         : 0.8037
+F1             : 0.8063
+ROC_AUC        : 0.8906
+
+------------------------------------------------------------
+TEST SET METRICS:
+------------------------------------------------------------
+ACCURACY       : 0.8058
+PRECISION      : 0.1786
+RECALL         : 0.7153
+F1             : 0.2858
+ROC_AUC        : 0.8421
+
+------------------------------------------------------------
+CONFUSION MATRIX (Test Set):
+------------------------------------------------------------
+True Negatives:   37490  |  False Positives:   8735
+False Negatives:    756  |  True Positives:    1899

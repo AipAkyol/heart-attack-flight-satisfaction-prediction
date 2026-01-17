@@ -1,0 +1,71 @@
+============================================================
+XGBOOST MODEL - HEART ATTACK PREDICTION
+============================================================
+
+------------------------------------------------------------
+MODEL PARAMETERS:
+------------------------------------------------------------
+objective: binary:logistic
+base_score: None
+booster: None
+callbacks: None
+colsample_bylevel: None
+colsample_bynode: None
+colsample_bytree: None
+device: None
+early_stopping_rounds: None
+enable_categorical: False
+eval_metric: None
+feature_types: None
+feature_weights: None
+gamma: 0.1
+grow_policy: None
+importance_type: None
+interaction_constraints: None
+learning_rate: 0.008
+max_bin: None
+max_cat_threshold: None
+max_cat_to_onehot: None
+max_delta_step: None
+max_depth: 5
+max_leaves: None
+min_child_weight: 3
+missing: nan
+monotone_constraints: None
+multi_strategy: None
+n_estimators: 1100
+n_jobs: None
+num_parallel_tree: None
+random_state: 28
+reg_alpha: None
+reg_lambda: None
+sampling_method: None
+scale_pos_weight: None
+subsample: None
+tree_method: None
+validate_parameters: None
+verbosity: None
+
+------------------------------------------------------------
+TRAINING SET METRICS:
+------------------------------------------------------------
+ACCURACY       : 0.9473
+PRECISION      : 0.9571
+RECALL         : 0.9366
+F1             : 0.9468
+ROC_AUC        : 0.9862
+
+------------------------------------------------------------
+TEST SET METRICS:
+------------------------------------------------------------
+ACCURACY       : 0.9312
+PRECISION      : 0.3903
+RECALL         : 0.4734
+F1             : 0.4278
+ROC_AUC        : 0.8609
+
+------------------------------------------------------------
+CONFUSION MATRIX (Test Set):
+------------------------------------------------------------
+True Negatives:   44261  |  False Positives:   1964
+False Negatives:   1398  |  True Positives:    1257

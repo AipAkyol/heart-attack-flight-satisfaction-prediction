@@ -1,0 +1,119 @@
+============================================================
+RANDOM FOREST WITH K-FOLD CROSS VALIDATION
+HEART ATTACK PREDICTION
+============================================================
+Number of Folds: 5
+
+------------------------------------------------------------
+MODEL PARAMETERS:
+------------------------------------------------------------
+n_estimators: 300
+max_depth: 20
+min_samples_split: 10
+min_samples_leaf: 4
+max_features: sqrt
+random_state: 28
+n_jobs: -1
+verbose: 0
+class_weight: balanced
+
+------------------------------------------------------------
+TRAINING SET SUMMARY (across all folds):
+------------------------------------------------------------
+ACCURACY       : 0.9652 ± 0.0002 (min: 0.9649, max: 0.9655)
+PRECISION      : 0.9631 ± 0.0003 (min: 0.9625, max: 0.9633)
+RECALL         : 0.9675 ± 0.0005 (min: 0.9668, max: 0.9680)
+F1             : 0.9653 ± 0.0002 (min: 0.9650, max: 0.9656)
+ROC_AUC        : 0.9948 ± 0.0000 (min: 0.9947, max: 0.9948)
+
+------------------------------------------------------------
+VALIDATION SET SUMMARY (across all folds):
+------------------------------------------------------------
+ACCURACY       : 0.9523 ± 0.0010 (min: 0.9511, max: 0.9537)
+PRECISION      : 0.9479 ± 0.0026 (min: 0.9448, max: 0.9515)
+RECALL         : 0.9572 ± 0.0012 (min: 0.9558, max: 0.9590)
+F1             : 0.9525 ± 0.0010 (min: 0.9514, max: 0.9539)
+ROC_AUC        : 0.9892 ± 0.0004 (min: 0.9889, max: 0.9898)
+
+------------------------------------------------------------
+TEST SET METRICS (Ensemble):
+------------------------------------------------------------
+ACCURACY       : 0.9231
+PRECISION      : 0.3555
+RECALL         : 0.5104
+F1             : 0.4191
+ROC_AUC        : 0.8634
+
+============================================================
+INDIVIDUAL FOLD RESULTS:
+============================================================
+
+Fold 1:
+  Training:
+    ACCURACY       : 0.9652
+    PRECISION      : 0.9633
+    RECALL         : 0.9672
+    F1             : 0.9652
+    ROC_AUC        : 0.9948
+  Validation:
+    ACCURACY       : 0.9524
+    PRECISION      : 0.9464
+    RECALL         : 0.9590
+    F1             : 0.9527
+    ROC_AUC        : 0.9890
+
+Fold 2:
+  Training:
+    ACCURACY       : 0.9655
+    PRECISION      : 0.9632
+    RECALL         : 0.9680
+    F1             : 0.9656
+    ROC_AUC        : 0.9948
+  Validation:
+    ACCURACY       : 0.9511
+    PRECISION      : 0.9448
+    RECALL         : 0.9581
+    F1             : 0.9514
+    ROC_AUC        : 0.9889
+
+Fold 3:
+  Training:
+    ACCURACY       : 0.9654
+    PRECISION      : 0.9632
+    RECALL         : 0.9679
+    F1             : 0.9655
+    ROC_AUC        : 0.9948
+  Validation:
+    ACCURACY       : 0.9537
+    PRECISION      : 0.9515
+    RECALL         : 0.9562
+    F1             : 0.9539
+    ROC_AUC        : 0.9898
+
+Fold 4:
+  Training:
+    ACCURACY       : 0.9651
+    PRECISION      : 0.9625
+    RECALL         : 0.9678
+    F1             : 0.9652
+    ROC_AUC        : 0.9948
+  Validation:
+    ACCURACY       : 0.9512
+    PRECISION      : 0.9463
+    RECALL         : 0.9568
+    F1             : 0.9515
+    ROC_AUC        : 0.9889
+
+Fold 5:
+  Training:
+    ACCURACY       : 0.9649
+    PRECISION      : 0.9631
+    RECALL         : 0.9668
+    F1             : 0.9650
+    ROC_AUC        : 0.9947
+  Validation:
+    ACCURACY       : 0.9530
+    PRECISION      : 0.9506
+    RECALL         : 0.9558
+    F1             : 0.9532
+    ROC_AUC        : 0.9895
